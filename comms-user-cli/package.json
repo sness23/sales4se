@@ -1,0 +1,29 @@
+{
+  "name": "comms-user-cli",
+  "version": "0.0.1",
+  "description": "TUI chat client with real-time typing - like unix talk",
+  "type": "module",
+  "bin": {
+    "comms-user-cli": "./bin/run.js"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "dev": "tsc -b && node bin/run.js",
+    "start": "node bin/run.js"
+  },
+  "dependencies": {
+    "blessed": "^0.1.81",
+    "uuid": "^13.0.0",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "@types/blessed": "^0.1.25",
+    "@types/node": "^18",
+    "@types/ws": "^8.18.1",
+    "@types/uuid": "^10.0.0",
+    "typescript": "^5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

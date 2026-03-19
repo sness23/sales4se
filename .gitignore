@@ -1,0 +1,8 @@
+server/logs/
+server/data/*.db
+node_modules/
+.env
+.env.local
+.env.production
+
+.serena
